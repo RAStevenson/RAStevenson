@@ -18,6 +18,15 @@ research and live execution.
   Each forecast is a five-quantile band, committed to git before its
   outcome by design and scored against what happened.
 
+- [ab-testing-framework](https://github.com/RAStevenson/ab-testing-framework)
+  reads an exported A/B test file, one row per user, and prints a readout
+  that puts the data checks before the results. It corrects the primary
+  metric's p-values across treatments with Holm, applies CUPED where a
+  pre-experiment column exists, and monitors a run still going, day by day,
+  against its planned size. That monitoring, which neither statsmodels nor
+  scipy offers, uses Lan-DeMets alpha spending. The readout is demonstrated
+  on the Hillstrom e-mail experiment.
+
 - [survival-analysis-pipeline](https://github.com/RAStevenson/survival-analysis-pipeline)
   fits and evaluates any right-censored duration dataset. It fits an XGBoost
   accelerated-failure-time model against a Cox proportional hazards baseline
