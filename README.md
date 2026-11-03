@@ -25,7 +25,7 @@ research and live execution.
   pre-experiment column exists, and monitors a run still going, day by day,
   against its planned size. That monitoring, which neither statsmodels nor
   scipy offers, uses Lan-DeMets alpha spending. The readout is demonstrated
-  on the Hillstrom e-mail experiment.
+  on the Hillstrom email experiment.
 
 - [survival-analysis-pipeline](https://github.com/RAStevenson/survival-analysis-pipeline)
   fits and evaluates any right-censored duration dataset. It fits an XGBoost
