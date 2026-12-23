@@ -24,7 +24,7 @@ Data scientist and licensed Professional Engineer with eight years of mechanical
 - [survival-analysis-pipeline](https://github.com/RAStevenson/survival-analysis-pipeline)
   fits and evaluates any right-censored duration dataset. It fits an XGBoost
   accelerated-failure-time model against a Cox proportional hazards baseline
-  on temporal folds and generates a report. Validated on synthetic data with
+  on temporal folds and generates a report. Checked on synthetic data with
   a known answer, then demonstrated on Chicago business licenses and the
   flchain clinical cohort.
 
