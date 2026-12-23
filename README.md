@@ -1,14 +1,8 @@
 # Robert Andrew Stevenson
 
-Data scientist, forecasting and time series. Mechanical engineer and licensed
-Professional Engineer.
+Data Scientist | Forecasting and Time Series | Licensed Professional Engineer
 
-Since 2020 I have built automated trading systems, most recently an
-end-to-end data collection pipeline and machine-learning forecasting system
-for financial time series. That work is where I learned the hard problem is
-honest evaluation. The emphasis throughout has been leakage prevention,
-out-of-sample validation, forecast calibration, and reproducibility between
-research and live execution.
+Data scientist and licensed Professional Engineer with eight years of mechanical design experience on cross-functional teams. For 7+ years, I have worked independently, building an end-to-end data collection pipeline and ML forecasting system for financial time series. The system's strategies are deployed to a live environment and run 24/7 with risk limits and remote monitoring. The emphasis throughout has been leakage prevention, out-of-sample validation, forecast calibration, and reproducibility between research and deployment.
 
 ## Public work
 
